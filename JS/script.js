@@ -1,4 +1,4 @@
-
+learn(ap01 - js): encerra secao 1.6.2
 // //funções
 // //functions
 // //arrow functions
